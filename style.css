@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, 'Segoe UI', 'Inter', sans-serif;
+}
+
+body {
+    background: #F0FDF4;
+    color: #134E4A;
+}
+
+.app-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background: white;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    box-shadow: 0 8px 20px rgba(13, 148, 136, 0.08);
+    border: 1px solid #A7F3D0;
+    margin-bottom: 2.5rem;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+.logo-text {
+    font-weight: 800;
+    font-size: 1.6rem;
+    background: linear-gradient(135deg, #0D9488, #0F766E);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.5rem 0;
+    color: #115E59;
+    transition: 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link.active {
+    color: #0D9488;
+    border-bottom-color: #0D9488;
+}
+
+.favorite-badge {
+    background: #FEE2E2;
+    color: #B91C1C;
+    border-radius: 40px;
+    padding: 0.25rem 0.9rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.back-button {
+    background: #ECFDF5;
+    border: 1px solid #A7F3D0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.2rem;
+    border-radius: 2rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #0F766E;
+    transition: all 0.2s;
+}
+
+.back-button:hover {
+    background: #CCFBF1;
+    border-color: #0D9488;
+}
+
+/* Posts Grid */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.8rem;
+}
+
+.post-card {
+    background: white;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(13, 148, 136, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid #D1FAE5;
+}
+
+.post-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 28px -10px rgba(13, 148, 136, 0.2);
+}
+
+.post-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+    color: #134E4A;
+}
+
+.post-body {
+    color: #115E59;
+    margin: 0.5rem 0 1rem 0;
+    line-height: 1.5;
+}
+
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1rem 0;
+}
+
+.tag {
+    background: #CCFBF1;
+    color: #0F766E;
+    padding: 0.2rem 0.8rem;
+    border-radius: 30px;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.card-actions {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.8rem;
+}
+
+.btn-fav {
+    background: none;
+    border: 1px solid #A7F3D0;
+    padding: 0.5rem 1rem;
+    border-radius: 40px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+    color: #0F766E;
+    transition: 0.2s;
+}
+
+.btn-fav.active {
+    background: #0D9488;
+    border-color: #0D9488;
+    color: white;
+}
+
+.btn-fav:hover {
+    background: #CCFBF1;
+}
+
+.btn-details {
+    background: transparent;
+    border: none;
+    color: #0D9488;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.8rem;
+    text-decoration: underline;
+}
+
+/* Details Page */
+.details-card {
+    background: white;
+    border-radius: 1.8rem;
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 12px 28px rgba(13, 148, 136, 0.1);
+    border: 1px solid #A7F3D0;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: white;
+    border-radius: 2rem;
+    color: #0D9488;
+    border: 1px dashed #5EEAD4;
+}
+
+.loading-spinner {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.2rem;
+    color: #0D9488;
+    font-weight: 600;
+}
+
+@media (max-width: 680px) {
+    .app-container {
+        padding: 1rem;
+    }
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
